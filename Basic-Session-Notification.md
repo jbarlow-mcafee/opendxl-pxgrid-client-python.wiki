@@ -6,7 +6,9 @@ The majority of the sample code is shown below.
 ### Prerequisites
 
 * The Python client has been authorized to receive `DXL Cisco pxGrid Notifications`.
-  * [https://opendxl.github.io/opendxl-pxgrid-python-client/pydoc/pxgridauth.html](https://opendxl.github.io/opendxl-pxgrid-python-client/pydoc/pxgridauth.html)
+  * [https://opendxl.github.io/opendxl-pxgrid-client-python/pydoc/pxgridauth.html](https://opendxl.github.io/opendxl-pxgrid-client-python/pydoc/pxgridauth.html)
+* ``Session Notifications`` from pxGrid have been enabled.
+  * [https://opendxl.github.io/opendxl-pxgrid-client-python/pydoc/pxgridnotifications.html](https://opendxl.github.io/opendxl-pxgrid-client-python/pydoc/pxgridnotifications.html)
 
 ### Sample Code
 
@@ -37,8 +39,7 @@ with DxlClient(config) as dxl_client:
 ```
 
 Once a connection is established to the DXL fabric, a `CiscoPxGridClient`
-instance is created which will be used to invoke remote commands via Cisco
-pxGrid.
+instance is created which will be used to integrate with Cisco pxGrid.
 
 Next, the `add_session_callback()` method is invoked to register a callback for
 `session` event notifications.
@@ -64,8 +65,9 @@ for more details).
 For example, you could run the following RADIUS simulator commands in a separate
 terminal command window to startup a new session for a simulated endpoint:
 
-> java -cp RadiusSimulator.jar -DUSERNAME=iseuser -DPASSWORD=isepass -DFRAMED_IP_ADDRESS=192.168.1.1 -DFRAMED_IP_MASK=255.255.255.0 -DCALLING_STATION=00:11:22:33:44:55 -DAUDIT_SESSION_ID=1234 RadiusAuthentication 192.168.1.2
-> java -cp RadiusSimulator.jar -DUSERNAME=iseuser -DPASSWORD=isepass -DFRAMED_IP_ADDRESS=192.168.1.1 -DFRAMED_IP_MASK=255.255.255.0 -DCALLING_STATION=00:11:22:33:44:55 -DAUDIT_SESSION_ID=1234 RadiusAccountingStart 192.168.1.2
+    java -cp RadiusSimulator.jar -DUSERNAME=iseuser -DPASSWORD=isepass -DFRAMED_IP_ADDRESS=192.168.1.1 -DFRAMED_IP_MASK=255.255.255.0 -DCALLING_STATION=00:11:22:33:44:55 -DAUDIT_SESSION_ID=1234 RadiusAuthentication 192.168.1.2
+
+    java -cp RadiusSimulator.jar -DUSERNAME=iseuser -DPASSWORD=isepass -DFRAMED_IP_ADDRESS=192.168.1.1 -DFRAMED_IP_MASK=255.255.255.0 -DCALLING_STATION=00:11:22:33:44:55 -DAUDIT_SESSION_ID=1234 RadiusAccountingStart 192.168.1.2
 
 These commands would establish a session for the endpoint `192.168.1.1` on
 the ISE server `192.168.1.2`.
@@ -127,7 +129,7 @@ notification example after the session has been started:
 You could run the following RADIUS simulator command in a separate terminal
 command window to disconnect the simulated endpoint's session:
 
-> java -cp RadiusSimulator.jar -DUSERNAME=iseuser -DPASSWORD=isepass -DFRAMED_IP_ADDRESS=192.168.1.1 -DFRAMED_IP_MASK=255.255.255.0 -DCALLING_STATION=00:11:22:33:44:55 -DAUDIT_SESSION_ID=1234 RadiusAccountingStop 192.168.1.2
+    java -cp RadiusSimulator.jar -DUSERNAME=iseuser -DPASSWORD=isepass -DFRAMED_IP_ADDRESS=192.168.1.1 -DFRAMED_IP_MASK=255.255.255.0 -DCALLING_STATION=00:11:22:33:44:55 -DAUDIT_SESSION_ID=1234 RadiusAccountingStop 192.168.1.2
 
 A message similar to the following should appear in the output of the
 notification example after the session has been disconnected:

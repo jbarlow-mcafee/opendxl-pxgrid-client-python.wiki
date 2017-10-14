@@ -6,8 +6,10 @@ The majority of the sample code is shown below.
 ### Prerequisites
 
 * The Python client has been authorized to receive `DXL Cisco pxGrid Notifications`.
-  * [https://opendxl.github.io/opendxl-pxgrid-python-client/pydoc/pxgridauth.html](https://opendxl.github.io/opendxl-pxgrid-python-client/pydoc/pxgridauth.html)
-* An ANC policy has been configured. The policy could be created by logging
+  * [https://opendxl.github.io/opendxl-pxgrid-client-python/pydoc/pxgridauth.html](https://opendxl.github.io/opendxl-pxgrid-client-python/pydoc/pxgridauth.html)
+* ANC ``Update Policy`` notifications from pxGrid have been enabled.
+  * [https://opendxl.github.io/opendxl-pxgrid-client-python/pydoc/pxgridnotifications.html](https://opendxl.github.io/opendxl-pxgrid-client-python/pydoc/pxgridnotifications.html)
+* An ANC policy has been created. The policy could be created by logging
   into the Cisco _Identity Services Engine_ (ISE) web interface and performing
   the following steps:
 
@@ -47,8 +49,7 @@ with DxlClient(config) as dxl_client:
 ```
 
 Once a connection is established to the DXL fabric, a `CiscoPxGridClient`
-instance is created which will be used to invoke remote commands via Cisco
-pxGrid.
+instance is created which will be used to integrate with Cisco pxGrid.
 
 Next, the `add_update_policy_callback()` method is invoked to register
 a callback for `update policy` event notifications.

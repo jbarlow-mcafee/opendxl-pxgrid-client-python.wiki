@@ -6,7 +6,9 @@ The majority of the sample code is shown below.
 ### Prerequisites
 
 * The Python client has been authorized to receive `DXL Cisco pxGrid Notifications`.
-  * [https://opendxl.github.io/opendxl-pxgrid-python-client/pydoc/pxgridauth.html](https://opendxl.github.io/opendxl-pxgrid-python-client/pydoc/pxgridauth.html)
+  * [https://opendxl.github.io/opendxl-pxgrid-client-python/pydoc/pxgridauth.html](https://opendxl.github.io/opendxl-pxgrid-client-python/pydoc/pxgridauth.html)
+* ANC ``Create Policy`` notifications from pxGrid have been enabled.
+  * [https://opendxl.github.io/opendxl-pxgrid-client-python/pydoc/pxgridnotifications.html](https://opendxl.github.io/opendxl-pxgrid-client-python/pydoc/pxgridnotifications.html)
 
 ### Sample Code
 
@@ -37,8 +39,7 @@ with DxlClient(config) as dxl_client:
 ```
 
 Once a connection is established to the DXL fabric, a `CiscoPxGridClient`
-instance is created which will be used to invoke remote commands via Cisco
-pxGrid.
+instance is created which will be used to integrate with Cisco pxGrid.
 
 Next, the `add_create_policy_callback()` method is invoked to register
 a callback for `create policy` event notifications.

@@ -7,7 +7,7 @@ The majority of the sample code is shown below.
 ### Prerequisites
 
 * The Python client has been authorized to perform `DXL Cisco pxGrid Queries`.
-  * [https://opendxl.github.io/opendxl-pxgrid-python-client/pydoc/pxgridauth.html](https://opendxl.github.io/opendxl-pxgrid-python-client/pydoc/pxgridauth.html)
+  * [https://opendxl.github.io/opendxl-pxgrid-client-python/pydoc/pxgridauth.html](https://opendxl.github.io/opendxl-pxgrid-client-python/pydoc/pxgridauth.html)
 * Run through the steps in the
   [Apply Endpoint Policy by MAC-Address](Basic-Apply-ANC-Endpoint-Policy-by-MAC-Address)
   example to apply a policy to an endpoint. A run of this example can then
@@ -60,8 +60,7 @@ with DxlClient(config) as dxl_client:
 ```
 
 Once a connection is established to the DXL fabric, a `CiscoPxGridClient`
-instance is created which will be used to invoke remote commands via Cisco
-pxGrid.
+instance is created which will be used to integrate with Cisco pxGrid.
 
 Next, the `clear_endpoint_policy_by_mac()` method is invoked with the MAC
 address of the endpoint for which to clear the policy.

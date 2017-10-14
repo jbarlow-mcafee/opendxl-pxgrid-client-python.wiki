@@ -7,7 +7,7 @@ The majority of the sample code is shown below.
 ### Prerequisites
 
 * The Python client has been authorized to perform `DXL Cisco pxGrid Queries`.
-  * [https://opendxl.github.io/opendxl-pxgrid-python-client/pydoc/pxgridauth.html](https://opendxl.github.io/opendxl-pxgrid-python-client/pydoc/pxgridauth.html)
+  * [https://opendxl.github.io/opendxl-pxgrid-client-python/pydoc/pxgridauth.html](https://opendxl.github.io/opendxl-pxgrid-client-python/pydoc/pxgridauth.html)
 
 ### Configuration
 
@@ -21,7 +21,7 @@ To specify the MAC address of an endpoint for which to send the mitigation
 action. For example:
 
 ```python
-HOST_MAC = "<SPECIFY_MAC_ADDRESS>"
+HOST_MAC = "00:11:22:33:44:55"
 ```
 
 ### Sample Code
@@ -53,8 +53,7 @@ with DxlClient(config) as dxl_client:
 ```
 
 Once a connection is established to the DXL fabric, a `CiscoPxGridClient`
-instance is created which will be used to invoke remote commands via Cisco
-pxGrid.
+instance is created which will be used to integrate with Cisco pxGrid.
 
 Next, the `send_mitigation_action_by_mac()` method is invoked with the MAC
 address of the endpoint and a mitigation action, `EpsAction.QUARANTINE`.

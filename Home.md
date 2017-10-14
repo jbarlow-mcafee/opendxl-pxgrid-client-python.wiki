@@ -6,9 +6,9 @@ Python Client Library and examples.
 ## Overview
 
 The Cisco pxGrid DXL Python client library provides a high level wrapper for
-invoking
-[Cisco pxGrid](https://www.cisco.com/c/en/us/products/security/pxgrid.html) via
-the
+integrating
+[Cisco pxGrid](https://www.cisco.com/c/en/us/products/security/pxgrid.html)
+with the
 [Data Exchange Layer](http://www.mcafee.com/us/solutions/data-exchange-layer.aspx)
 (DXL) fabric.
 

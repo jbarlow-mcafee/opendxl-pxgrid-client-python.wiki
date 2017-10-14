@@ -7,12 +7,12 @@ The majority of the sample code is shown below.
 ### Prerequisites
 
 * The Python client has been authorized to perform `DXL Cisco pxGrid Queries`.
-  * [https://opendxl.github.io/opendxl-pxgrid-python-client/pydoc/pxgridauth.html](https://opendxl.github.io/opendxl-pxgrid-python-client/pydoc/pxgridauth.html)
+  * [https://opendxl.github.io/opendxl-pxgrid-client-python/pydoc/pxgridauth.html](https://opendxl.github.io/opendxl-pxgrid-client-python/pydoc/pxgridauth.html)
 * A session has been established with the Cisco _Identity Services Engine_ (ISE)
   server for an endpoint. The endpoint's IP address will be used when running
   this example. For an example on creating a simulated session for testing, see
   the Cisco _RADIUS Simulator_ command examples in the
-  [Session Notification](Basic-Identity-Session-Notification) example.
+  [Session Notification](Basic-Session-Notification) example.
 
 ### Configuration
 
@@ -62,8 +62,7 @@ with DxlClient(config) as dxl_client:
 ```
 
 Once a connection is established to the DXL fabric, a `CiscoPxGridClient`
-instance is created which will be used to invoke remote commands via Cisco
-pxGrid.
+instance is created which will be used to integrate with Cisco pxGrid.
 
 Next, the `send_mitigation_action_by_ip()` method is invoked with the IP
 address of the endpoint and a mitigation action, `EpsAction.QUARANTINE`.
