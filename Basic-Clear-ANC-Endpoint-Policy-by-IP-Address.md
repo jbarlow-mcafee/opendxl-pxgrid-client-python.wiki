@@ -60,7 +60,7 @@ with DxlClient(config) as dxl_client:
 ```
 
 Once a connection is established to the DXL fabric, a `CiscoPxGridClient`
-instance is created which will be used to integrate with Cisco pxGrid.
+instance is created which will be used to communicate with Cisco pxGrid.
 
 Next, the `clear_endpoint_policy_by_ip()` method is invoked with the IP address
 of the endpoint for which to clear the policy.

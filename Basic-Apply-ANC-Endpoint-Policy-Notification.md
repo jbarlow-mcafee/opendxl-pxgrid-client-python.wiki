@@ -51,7 +51,7 @@ with DxlClient(config) as dxl_client:
 ```
 
 Once a connection is established to the DXL fabric, a `CiscoPxGridClient`
-instance is created which will be used to integrate with Cisco pxGrid.
+instance is created which will be used to communicate with Cisco pxGrid.
 
 Next, the `add_apply_endpoint_policy_callback()` method is invoked to register
 a callback for `apply policy` event notifications.
