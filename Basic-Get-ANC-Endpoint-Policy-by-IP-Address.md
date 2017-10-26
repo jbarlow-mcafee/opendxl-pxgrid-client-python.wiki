@@ -4,30 +4,6 @@ address.
 
 The majority of the sample code is shown below.
 
-### Prerequisites
-
-* The Python client has been authorized to perform `DXL Cisco pxGrid Queries`.
-  * [https://opendxl.github.io/opendxl-pxgrid-client-python/pydoc/pxgridauth.html](https://opendxl.github.io/opendxl-pxgrid-client-python/pydoc/pxgridauth.html)
-* Run through the steps in the
-  [Apply Endpoint Policy by IP Address](Basic-Apply-ANC-Endpoint-Policy-by-IP-Address)
-  example to apply a policy to an endpoint. A run of this example can then get
-  policy information for the endpoint.
-
-### Configuration
-
-Update the following line in the sample:
-
-```python
-HOST_IP = "<SPECIFY_IP_ADDRESS>"
-```
-    
-To specify the IP address of an endpoint for which get information. For
-example:
-
-```python
-HOST_IP = "192.168.1.1"
-```
-
 ### Sample Code
 
 ```python
@@ -84,8 +60,6 @@ should appear similar to the following:
     "ancStatus": "success"
 }
 ```
-
-The received results are displayed.
 
 If no policy has already been associated with the endpoint but an active
 session exists for the endpoint before the example is run, an `Exception`

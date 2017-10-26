@@ -4,26 +4,6 @@ its MAC address.
 
 The majority of the sample code is shown below.
 
-### Prerequisites
-
-* The Python client has been authorized to perform `DXL Cisco pxGrid Queries`.
-  * [https://opendxl.github.io/opendxl-pxgrid-client-python/pydoc/pxgridauth.html](https://opendxl.github.io/opendxl-pxgrid-client-python/pydoc/pxgridauth.html)
-
-### Configuration
-
-Update the following line in the sample:
-
-```python
-HOST_MAC = "<SPECIFY_MAC_ADDRESS>"
-```
-    
-To specify the MAC address of an endpoint for which to send the mitigation
-action. For example:
-
-```python
-HOST_MAC = "00:11:22:33:44:55"
-```
-
 ### Sample Code
 
 ```python
@@ -72,5 +52,3 @@ The output should appear similar to the following:
     "mitigationStatus": "complete"
 }
 ```
-
-The received results are displayed.

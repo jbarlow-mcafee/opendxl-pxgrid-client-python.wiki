@@ -4,31 +4,6 @@ its IP address.
 
 The majority of the sample code is shown below.
 
-### Prerequisites
-
-* The Python client has been authorized to perform `DXL Cisco pxGrid Queries`.
-  * [https://opendxl.github.io/opendxl-pxgrid-client-python/pydoc/pxgridauth.html](https://opendxl.github.io/opendxl-pxgrid-client-python/pydoc/pxgridauth.html)
-* A session has been established with the Cisco _Identity Services Engine_ (ISE)
-  server for an endpoint. The endpoint's IP address will be used when running
-  this example. For an example on creating a simulated session for testing, see
-  the Cisco _RADIUS Simulator_ command examples in the
-  [Session Notification](Basic-Session-Notification) example.
-
-### Configuration
-
-Update the following line in the sample:
-
-```python
-HOST_IP = "<SPECIFY_IP_ADDRESS>"
-```
-    
-To specify the IP address of an endpoint for which to send the mitigation
-action. For example:
-
-```python
-HOST_IP = "192.168.1.1"
-```
-
 ### Sample Code
 
 ```python
@@ -81,8 +56,6 @@ The output should appear similar to the following:
     "mitigationStatus": "complete"
 }
 ```
-
-The received results are displayed.
 
 If no session has been established for an endpoint which corresponds to the IP
 address, an `Exception` should be raised and output similar to the following

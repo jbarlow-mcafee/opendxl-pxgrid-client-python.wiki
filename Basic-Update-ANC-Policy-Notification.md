@@ -3,23 +3,6 @@ Control_ (ANC) `update policy` notifications via DXL and Cisco pxGrid.
 
 The majority of the sample code is shown below.
 
-### Prerequisites
-
-* The Python client has been authorized to receive `DXL Cisco pxGrid Notifications`.
-  * [https://opendxl.github.io/opendxl-pxgrid-client-python/pydoc/pxgridauth.html](https://opendxl.github.io/opendxl-pxgrid-client-python/pydoc/pxgridauth.html)
-* ANC ``Update Policy`` notifications from pxGrid have been enabled.
-  * [https://opendxl.github.io/opendxl-pxgrid-client-python/pydoc/pxgridnotifications.html](https://opendxl.github.io/opendxl-pxgrid-client-python/pydoc/pxgridnotifications.html)
-* An ANC policy has been created. The policy could be created by logging
-  into the Cisco _Identity Services Engine_ (ISE) web interface and performing
-  the following steps:
-
-    * Navigate to **Operations** &rarr; **Adaptive Network Control** &rarr;
-      **Policy List**.
-    * On the **List** screen, click on the **Add** button.
-    * On the **List** &rarr; **New** screen, enter `test_policy` in the
-      **name** field, select ``QUARANTINE`` in the **Action** field, and press
-      the **Submit** button.
-
 ### Sample Code
 
 ```python

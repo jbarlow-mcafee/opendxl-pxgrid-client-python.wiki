@@ -3,13 +3,6 @@ Engine_ (ISE) `session` notifications via DXL and Cisco pxGrid.
 
 The majority of the sample code is shown below.
 
-### Prerequisites
-
-* The Python client has been authorized to receive `DXL Cisco pxGrid Notifications`.
-  * [https://opendxl.github.io/opendxl-pxgrid-client-python/pydoc/pxgridauth.html](https://opendxl.github.io/opendxl-pxgrid-client-python/pydoc/pxgridauth.html)
-* ``Session Notifications`` from pxGrid have been enabled.
-  * [https://opendxl.github.io/opendxl-pxgrid-client-python/pydoc/pxgridnotifications.html](https://opendxl.github.io/opendxl-pxgrid-client-python/pydoc/pxgridnotifications.html)
-
 ### Sample Code
 
 ```python

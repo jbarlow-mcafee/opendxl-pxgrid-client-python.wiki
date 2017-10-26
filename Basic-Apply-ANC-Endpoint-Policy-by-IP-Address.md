@@ -4,41 +4,6 @@ address.
 
 The majority of the sample code is shown below.
 
-### Prerequisites
-
-* The Python client has been authorized to perform `DXL Cisco pxGrid Queries`.
-  * [https://opendxl.github.io/opendxl-pxgrid-client-python/pydoc/pxgridauth.html](https://opendxl.github.io/opendxl-pxgrid-client-python/pydoc/pxgridauth.html)
-* A session has been established with the Cisco _Identity Services Engine_ (ISE)
-  server for an endpoint. The endpoint's IP address will be used when running
-  this example. For an example on creating a simulated session for testing, see
-  the Cisco _RADIUS Simulator_ command examples in the
-  [Session Notification](Basic-Session-Notification) example.
-* An ANC policy named `quarantine_policy` has been created. The policy
-  could be created by logging into the ISE web interface and performing the
-  following steps:
-
-    * Navigate to **Operations** &rarr; **Adaptive Network Control** &rarr;
-      **Policy List**.
-    * On the **List** screen, click on the **Add** button.
-    * On the **List** &rarr; **New** screen, enter `quarantine_policy` in the
-      **name** field, select `QUARANTINE` in the **Action** field, and press
-      the **Submit** button.
-
-### Configuration
-
-Update the following line in the sample:
-
-```python
-HOST_IP = "<SPECIFY_IP_ADDRESS>"
-```
-    
-To specify the IP address of an endpoint for which to apply the
-`quarantine_policy`. For example:
-
-```python
-HOST_IP = "192.168.1.1"
-```
-
 ### Sample Code
 
 ```python
@@ -91,8 +56,6 @@ The output should appear similar to the following:
     "ancStatus": "success"
 }
 ```
-
-The received results are displayed.
 
 If the `quarantine_policy` has already been associated with the endpoint
 before the example is run, an `Exception` should be raised and output similar

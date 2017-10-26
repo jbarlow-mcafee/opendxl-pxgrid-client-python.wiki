@@ -4,30 +4,6 @@ MAC address.
 
 The majority of the sample code is shown below.
 
-### Prerequisites
-
-* The Python client has been authorized to perform `DXL Cisco pxGrid Queries`.
-  * [https://opendxl.github.io/opendxl-pxgrid-client-python/pydoc/pxgridauth.html](https://opendxl.github.io/opendxl-pxgrid-client-python/pydoc/pxgridauth.html)
-* Run through the steps in the
-  [Apply Endpoint Policy by MAC-Address](Basic-Apply-ANC-Endpoint-Policy-by-MAC-Address)
-  example to apply a policy to an endpoint. A run of this example can then
-  clear the policy.
-
-### Configuration
-
-Update the following line in the sample:
-
-```python
-HOST_MAC = "<SPECIFY_MAC_ADDRESS>"
-```
-    
-To specify the MAC address of an endpoint for which to clear the policy. For
-example:
-
-```python
-HOST_MAC = "00:11:22:33:44:55"
-```
-
 ### Sample Code
 
 ```python
@@ -78,8 +54,6 @@ The output should appear similar to the following:
     "ancStatus": "success"
 }
 ```
-
-The received results are displayed.
 
 If no policy has already been associated with the endpoint before the example
 is run, an `Exception` is raised and output similar to the following should
