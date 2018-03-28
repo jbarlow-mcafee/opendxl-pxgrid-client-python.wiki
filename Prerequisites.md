@@ -5,5 +5,7 @@ must be satisfied:
   * [https://github.com/opendxl/opendxl-client-python](https://github.com/opendxl/opendxl-client-python)
 * The OpenDXL Python Client prerequisites must be satisfied.
   * [https://opendxl.github.io/opendxl-client-python/pydoc/installation.html](https://opendxl.github.io/opendxl-client-python/pydoc/installation.html)
+* Python 2.7.9 or higher in the Python 2.x series or Python 3.4.0 or higher
+  in the Python 3.x series installed within a Windows or Linux environment.
 * The DXL fabric to which the client will connect has been bridged to Cisco
   pxGrid.
